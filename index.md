@@ -4,8 +4,6 @@ layout: page
 
 ## About Me
 
-![jinghan](\images\jinghan1.jpeg)<br><br>
-
 > 📌  **Latest News**<br>
 >
 > `[Jul 6, 2026]`  👩🏻‍💻 Joined the Interdisciplinary Research Center for Linguistic Sciences at USTC as a Research Assistant. <br>`[May 15, 2026]`  🎓 Successfully defended my M.A. thesis! 
